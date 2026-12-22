@@ -19,16 +19,18 @@ int main()
     {
         for(l = 0 ; l < j ; l++)
         {
-            printf("%d",a[k][l]);
+            printf("%d ",a[k][l]);
         }
+        printf("\n");
     }
     printf("The Transpose Matrix is:");
     for(k= 0 ; k < j ; k++)
     {
         for(l = 0 ; l < i ; l++)
         {
-            printf("%d",a[l][k]);
+            printf("%d ",a[l][k]);
         }
+        printf("\n");
     }
     return 0;
 }
