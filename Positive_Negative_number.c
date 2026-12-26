@@ -2,19 +2,19 @@
 int main()
 {
     int num;
-    printf("Enter the number: \n");
+    printf("Enter the number:\n");
     scanf("%d",&num);
     if(num>0)
     {
-        printf("Number is positive. \n");
+        printf("Number is positive.\n");
     }
     else if(num<0)
     {
-        printf("Number is Negative. \n");
+        printf("Number is Negative.\n");
     }
     else
     {
-        printf("Number is Zero \n");
+        printf("Number is Zero\n");
     }
     return 0;
 }
