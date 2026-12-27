@@ -7,7 +7,7 @@ int main()
     float a;
     printf("Enter radius: \n");
     scanf("%d",&radius);
-    a=area(radius, pi);
+    a=area(radius,pi);
     printf("The radius of circle is:%f",a);
     return 0;
 }
