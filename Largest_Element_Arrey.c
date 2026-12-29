@@ -11,6 +11,6 @@ int main() {
         }
     }
     
-    printf("Largest element:%d\n", max);
+    printf("Largest element: %d\n", max);
     return 0;
 }
