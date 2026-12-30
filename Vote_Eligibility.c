@@ -6,9 +6,9 @@ int main()
     scanf("%d",&age);
     if(age>18)
     {
-        printf("You are elligible for voting.\n");
+        printf("You are elligible for voting👎🏻.\n");
     }
     else
-    printf("You are not elligible for voting.\n");
+    printf("You are not elligible for voting👍🏻.\n");
     return 0;
 }

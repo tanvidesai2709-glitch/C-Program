@@ -10,7 +10,7 @@ int main()
         printf("Correct pin\nAccess Granted\n");
         else
     {
-        printf("Wrong password \n");
+        printf("Wrong password.\n");
       printf("Try Again\n");
         attempts++;
 }
