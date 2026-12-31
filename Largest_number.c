@@ -10,9 +10,9 @@ int main()
     }
     else if(b>a&&b>c)
     {
-        printf("b is largest number.\n");
+        printf("b is largest number. \n");
     }
     else
-    printf("c is largest number.\n");
+    printf("c is largest number. \n");
     return 0;
 }
